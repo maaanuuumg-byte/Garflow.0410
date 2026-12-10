@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GARFLOW | Garflow.0410 — Calzado & Camisas Deportivas G5 / G5 Plus</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Space Grotesk', 'sans-serif'],
+          },
+          colors: {
+            obsidian: {
+              950: '#070708',
+              900: '#0E0E10',
+              800: '#16161A',
+              700: '#222228',
+            },
+            crimson: {
+              600: '#DC2626',
+              500: '#EF4444',
+              400: '#F87171',
+            }
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-obsidian-950 text-zinc-100 font-sans antialiased selection:bg-crimson-600 selection:text-white overflow-x-hidden">
+
+  <!-- ==================== NAVBAR ==================== -->
+  <header class="sticky top-0 z-40 bg-obsidian-950/90 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Custom Minimalist Red & Black Geometric Logo for GARFLOW -->
+      <a href="#inicio" class="flex items-center gap-3.5 group focus:outline-none">
+        <div class="w-11 h-11 rounded-xl bg-obsidian-800 border border-white/10 flex items-center justify-center shadow-lg group-hover:border-crimson-500/70 transition-all duration-300">
+          <!-- Vector SVG Logo: Monograma G Geométrico + Escudo de Confianza + Trazo Atlético -->
+          <svg width="28" height="28" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logo Garflow">
+            <!-- Outer Protective Shield Frame -->
+            <path d="M18 3L31 8.5V18.5C31 26.2 25.4 31.8 18 34C10.6 31.8 5 26.2 5 18.5V8.5L18 3Z" stroke="#27272A" stroke-width="2" fill="#0E0E10"/>
+            <!-- Geometric "G" Monogram with Kinetic Speed Cut -->
+            <path d="M24.5 13.5C23.1 11.6 20.8 10.5 18 10.5C13.3 10.5 9.8 14 9.8 18.5C9.8 23 13.3 26.5 18 26.5C22.2 26.5 25.4 23.8 26 19.8H18V16.6H29.4V18.8C29.4 25.2 24.5 29.8 18 29.8C11.4 29.8 6.4 24.9 6.4 18.5C6.4 12.1 11.4 7.2 18 7.2C21.9 7.2 25.3 8.9 27.3 11.6L24.5 13.5Z" fill="#FFFFFF"/>
+            <!-- Crimson Precision Accent Bar -->
+            <path d="M17.5 16.6H29.4V19.8H19.2L17.5 16.6Z" fill="#EF4444"/>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <div class="flex items-center gap-2">
+            <span class="font-display font-bold text-xl tracking-wider text-white">GARFLOW</span>
+            <span class="text-[10px] font-bold uppercase tracking-widest px-2 py-0.5 rounded-full bg-crimson-600/20 text-crimson-400 border border-crimson-500/40">G5 / G5+</span>
+          </div>
+          <span class="text-[11px] text-zinc-400 tracking-wide">@garflow.0410</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-300">
+        <a href="#filosofia" class="hover:text-white transition-colors">Garantía & Confianza</a>
+        <a href="#identidad" class="hover:text-white transition-colors">Identidad</a>
+        <a href="#catalogo" class="hover:text-white transition-colors">Catálogo</a>
+        <a href="#portal-bcv" class="hover:text-crimson-400 transition-colors flex items-center gap-1.5">
+          <span class="w-1.5 h-1.5 rounded-full bg-crimson-500 animate-pulse"></span>
+          Portal Tasa BCV
+        </a>
+      </nav>
+
+      <!-- Direct WhatsApp CTA -->
+      <div class="flex items-center gap-3">
+        <button onclick="openOrderModal('Consulta Directa Garflow', 'Consultar BCV', 'G5 / G5 Plus', 27)" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-crimson-600 hover:bg-crimson-500 text-white font-semibold text-sm transition-all shadow-lg shadow-crimson-600/25 active:scale-95">
+          <i class="fa-brands fa-whatsapp text-base"></i>
+          <span>WhatsApp Directo</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section id="inicio" class="relative pt-14 pb-20 lg:pt-24 lg:pb-28 overflow-hidden">
+    <!-- Subtle Crimson Ambient Glow -->
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[780px] h-[380px] bg-gradient-to-tr from-crimson-600/20 via-crimson-500/5 to-transparent blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Left Copy -->
+        <div class="lg:col-span-7 space-y-7">
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-obsidian-800 border border-white/10 text-xs font-medium text-zinc-200">
+            <span class="w-2 h-2 rounded-full bg-crimson-500 animate-pulse"></span>
+            <span>Garflow.0410 • Pago Únicamente a Tasa Oficial BCV</span>
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-[1.08]">
+            Estilo deportivo de alto nivel con <span class="text-crimson-500">seguridad total</span> para ti.
+          </h1>
+
+          <p class="text-base sm:text-lg text-zinc-300 max-w-2xl leading-relaxed">
+            En <strong class="text-white">Garflow</strong> lo más importante eres tú. Garantizamos transparencia absoluta en cada encargo bajo pedido: calzado deportivo <strong class="text-white">G5</strong> y camisetas de fútbol <strong class="text-white">G5 y G5 Plus</strong> verificadas antes de llegar a tus manos.
+          </p>
+
+          <!-- Exact Price Range Badges -->
+          <div class="flex flex-wrap gap-3 pt-1">
+            <div class="px-4 py-2.5 rounded-xl bg-obsidian-900 border border-white/10 flex items-center gap-2.5">
+              <i class="fa-solid fa-shoe-prints text-crimson-500"></i>
+              <span class="text-sm text-zinc-200">Zapatos G5: <strong class="text-white">$27 a $33 BCV</strong></span>
+            </div>
+            <div class="px-4 py-2.5 rounded-xl bg-obsidian-900 border border-white/10 flex items-center gap-2.5">
+              <i class="fa-solid fa-shirt text-crimson-500"></i>
+              <span class="text-sm text-zinc-200">Camisas: <strong class="text-white">$27 G5</strong> • <strong class="text-crimson-400">$28 G5 Plus</strong></span>
+            </div>
+          </div>
+
+          <!-- CTAs -->
+          <div class="flex flex-col sm:flex-row gap-4 pt-2">
+            <a href="#catalogo" class="px-7 py-4 rounded-xl bg-crimson-600 hover:bg-crimson-500 text-white font-semibold text-sm sm:text-base transition-all text-center shadow-xl shadow-crimson-600/20">
+              Ver Catálogo & Precios
+            </a>
+            <a href="#portal-bcv" class="px-7 py-4 rounded-xl bg-obsidian-800 border border-white/10 text-white font-medium text-sm sm:text-base hover:border-crimson-500/60 transition-all text-center">
+              Calcular Tasa BCV
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Visual Showcase Card -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-3xl bg-gradient-to-b from-obsidian-800 to-obsidian-900 border border-white/10 p-6 sm:p-8 shadow-2xl">
+            <div class="flex items-center justify-between mb-6">
+              <div>
+                <p class="text-xs uppercase tracking-widest text-crimson-400 font-semibold">Respaldo Garflow.0410</p>
+                <h2 class="font-display text-xl font-bold text-white mt-0.5">Compromiso con el Cliente</h2>
+              </div>
+              <div class="w-12 h-12 rounded-2xl bg-crimson-600/15 border border-crimson-500/30 flex items-center justify-center text-crimson-500 text-xl">
+                <i class="fa-solid fa-shield-halved"></i>
+              </div>
+            </div>
+
+            <!-- Featured Visual Preview -->
+            <div class="rounded-2xl overflow-hidden bg-obsidian-950 border border-white/10 aspect-[16/10] mb-6 relative group">
+              <img
+                src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+                alt="Sneaker Deportivo Calidad G5 Garflow"
+                onerror="this.src='https://placehold.co/800x500/0E0E10/EF4444?text=GARFLOW+G5+SNEAKERS'"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div class="absolute bottom-3 left-3 right-3 px-3.5 py-2 rounded-xl bg-obsidian-950/90 backdrop-blur-md border border-white/10 flex items-center justify-between">
+                <span class="text-xs font-medium text-zinc-200">Zapatos G5 ($27 – $33) • Camisas G5/G5+</span>
+                <span class="text-xs font-bold text-crimson-400">BCV</span>
+              </div>
+            </div>
+
+            <!-- Trust Metrics -->
+            <div class="grid grid-cols-3 gap-3 text-center">
+              <div class="p-3 rounded-xl bg-obsidian-950/80 border border-white/5">
+                <p class="font-display text-lg font-bold text-white">$27–$33</p>
+                <p class="text-[11px] text-zinc-400">Zapatos G5</p>
+              </div>
+              <div class="p-3 rounded-xl bg-obsidian-950/80 border border-white/5">
+                <p class="font-display text-lg font-bold text-crimson-400">$27 / $28</p>
+                <p class="text-[11px] text-zinc-400">G5 & G5 Plus</p>
+              </div>
+              <div class="p-3 rounded-xl bg-obsidian-950/80 border border-white/5">
+                <p class="font-display text-lg font-bold text-white">100%</p>
+                <p class="text-[11px] text-zinc-400">Tasa BCV</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FILOSOFÍA Y GARANTÍA DE CONFIANZA ==================== -->
+  <section id="filosofia" class="py-20 bg-obsidian-900/80 border-y border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-14">
+        <p class="text-xs font-semibold uppercase tracking-widest text-crimson-400 mb-2">Bienestar & Seguridad</p>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mb-4">
+          Para Garflow, lo más importante es el cliente.
+        </h2>
+        <p class="text-zinc-300 text-base sm:text-lg leading-relaxed">
+          Cada pedido está respaldado por nuestra política de claridad y acompañamiento. Cuidamos tanto la seguridad de la tienda como tu tranquilidad al invertir tu dinero.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Pillar 1 -->
+        <div class="p-6 rounded-2xl bg-obsidian-800/80 border border-white/10 hover:border-crimson-500/50 transition-all">
+          <div class="w-12 h-12 rounded-xl bg-crimson-600/15 text-crimson-500 flex items-center justify-center text-xl mb-5">
+            <i class="fa-solid fa-user-shield"></i>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white mb-2">Protección al Cliente</h3>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            Confirmación personalizada de talla, modelo y calidad antes de procesar cualquier encargo.
+          </p>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="p-6 rounded-2xl bg-obsidian-800/80 border border-white/10 hover:border-crimson-500/50 transition-all">
+          <div class="w-12 h-12 rounded-xl bg-crimson-600/15 text-crimson-500 flex items-center justify-center text-xl mb-5">
+            <i class="fa-solid fa-landmark"></i>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white mb-2">Únicamente Tasa BCV</h3>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            Precios justos y transparentes calculados estrictamente a la tasa oficial del Banco Central de Venezuela.
+          </p>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="p-6 rounded-2xl bg-obsidian-800/80 border border-white/10 hover:border-crimson-500/50 transition-all">
+          <div class="w-12 h-12 rounded-xl bg-crimson-600/15 text-crimson-500 flex items-center justify-center text-xl mb-5">
+            <i class="fa-solid fa-medal"></i>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white mb-2">Calidad G5 & G5 Plus</h3>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            Acabados fieles en calzado G5 y parches gamuzados de alto relieve en nuestras camisas G5 Plus.
+          </p>
+        </div>
+
+        <!-- Pillar 4 -->
+        <div class="p-6 rounded-2xl bg-obsidian-800/80 border border-white/10 hover:border-crimson-500/50 transition-all">
+          <div class="w-12 h-12 rounded-xl bg-crimson-600/15 text-crimson-500 flex items-center justify-center text-xl mb-5">
+            <i class="fa-solid fa-truck-fast"></i>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white mb-2">Bajo Pedido & Envíos</h3>
+          <p class="text-sm text-zinc-300 leading-relaxed">
+            Trabajamos bajo pedido con despachos seguros a nivel nacional y seguimiento hasta tu entrega.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== IDENTIDAD DE MARCA & LOGO SVG ==================== -->
+  <section id="identidad" class="py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-3xl bg-obsidian-900 border border-white/10 p-8 sm:p-12 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <!-- Left Logo Showcase -->
+        <div class="lg:col-span-5 flex flex-col items-center justify-center p-8 rounded-2xl bg-obsidian-950 border border-white/10 text-center">
+          <svg width="116" height="116" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" class="mb-5 drop-shadow-[0_0_24px_rgba(239,68,68,0.3)]">
+            <path d="M18 3L31 8.5V18.5C31 26.2 25.4 31.8 18 34C10.6 31.8 5 26.2 5 18.5V8.5L18 3Z" stroke="#27272A" stroke-width="2" fill="#0E0E10"/>
+            <path d="M24.5 13.5C23.1 11.6 20.8 10.5 18 10.5C13.3 10.5 9.8 14 9.8 18.5C9.8 23 13.3 26.5 18 26.5C22.2 26.5 25.4 23.8 26 19.8H18V16.6H29.4V18.8C29.4 25.2 24.5 29.8 18 29.8C11.4 29.8 6.4 24.9 6.4 18.5C6.4 12.1 11.4 7.2 18 7.2C21.9 7.2 25.3 8.9 27.3 11.6L24.5 13.5Z" fill="#FFFFFF"/>
+            <path d="M17.5 16.6H29.4V19.8H19.2L17.5 16.6Z" fill="#EF4444"/>
+          </svg>
+          <span class="font-display text-2xl font-bold tracking-[0.22em] text-white">GARFLOW</span>
+          <span class="text-xs text-zinc-400 mt-1">@GARFLOW.0410 • EST. CALIDAD G5 / G5+</span>
+        </div>
+
+        <!-- Right Identity Explanation -->
+        <div class="lg:col-span-7 space-y-5">
+          <p class="text-xs font-semibold uppercase tracking-widest text-crimson-400">Identidad Visual Oficial</p>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-white">
+            Fuerza, precisión deportiva y respaldo en rojo y negro.
+          </h2>
+          <p class="text-zinc-300 text-sm sm:text-base leading-relaxed">
+            El emblema de <strong class="text-white">Garflow</strong> integra la inicial <strong class="text-white">G</strong> dentro de un escudo minimalista de líneas limpias, cortado por un trazo rojo dinámico. Representa el equilibrio perfecto entre energía atlética y la seguridad de comprar en una tienda seria que prioriza al cliente.
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+            <div class="p-4 rounded-xl bg-obsidian-800/70 border border-white/5">
+              <div class="flex items-center gap-2 mb-1.5">
+                <span class="w-3 h-3 rounded-full bg-obsidian-950 border border-white/30"></span>
+                <span class="text-xs font-semibold text-white">Negro Obsidiana</span>
+              </div>
+              <p class="text-xs text-zinc-400">Sobriedad, seriedad y estética deportiva minimalista.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-obsidian-800/70 border border-white/5">
+              <div class="flex items-center gap-2 mb-1.5">
+                <span class="w-3 h-3 rounded-full bg-crimson-500"></span>
+                <span class="text-xs font-semibold text-white">Rojo Carmesí</span>
+              </div>
+              <p class="text-xs text-zinc-400">Pasión competitiva, dinamismo y carácter.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-obsidian-800/70 border border-white/5">
+              <div class="flex items-center gap-2 mb-1.5">
+                <span class="w-3 h-3 rounded-full bg-white"></span>
+                <span class="text-xs font-semibold text-white">Blanco Puro</span>
+              </div>
+              <p class="text-xs text-zinc-400">Claridad, honestidad y transparencia en cada trato.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CATÁLOGO INTERACTIVO G5 / G5 PLUS ==================== -->
+  <section id="catalogo" class="py-20 bg-obsidian-900/60 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Header & Category Filters -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-widest text-crimson-400 mb-2">Catálogo Garflow.0410</p>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-white">Modelos y Tarifas Oficiales</h2>
+          <p class="text-sm text-zinc-400 mt-2">
+            Zapatos G5 desde <strong class="text-white">$27 hasta $33 BCV</strong> • Camisas de fútbol <strong class="text-white">$27 (G5)</strong> y <strong class="text-crimson-400">$28 (G5 Plus)</strong>.
+          </p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filtrar productos por categoría">
+          <button onclick="filterCatalog('all')" data-filter="all" class="filter-btn active px-4 py-2.5 rounded-xl text-sm font-semibold bg-crimson-600 text-white transition-all">
+            Todos
+          </button>
+          <button onclick="filterCatalog('zapatos')" data-filter="zapatos" class="filter-btn px-4 py-2.5 rounded-xl text-sm font-medium bg-obsidian-800 text-zinc-300 hover:text-white border border-white/10 transition-all">
+            Zapatos G5 ($27 - $33)
+          </button>
+          <button onclick="filterCatalog('futbol')" data-filter="futbol" class="filter-btn px-4 py-2.5 rounded-xl text-sm font-medium bg-obsidian-800 text-zinc-300 hover:text-white border border-white/10 transition-all">
+            Camisas Fútbol ($27 / $28)
+          </button>
+          <button onclick="filterCatalog('casual')" data-filter="casual" class="filter-btn px-4 py-2.5 rounded-xl text-sm font-medium bg-obsidian-800 text-zinc-300 hover:text-white border border-white/10 transition-all">
+            Ropa Casual
+          </button>
+        </div>
+      </div>
+
+      <!-- Notice Banner for Custom Models -->
+      <div class="mb-10 p-4 rounded-2xl bg-obsidian-800/90 border border-crimson-500/30 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-xl bg-crimson-600/20 text-crimson-400 flex items-center justify-center shrink-0">
+            <i class="fa-solid fa-layer-group"></i>
+          </div>
+          <p class="text-xs sm:text-sm text-zinc-200">
+            <strong class="text-white">Catálogo base de referencia:</strong> Aquí tienes nuestras líneas activas listas para ir incorporando tus modelos específicos de Nike, Jordan, Adidas, Asics y camisetas de clubes.
+          </p>
+        </div>
+        <button onclick="openOrderModal('Solicitar Fotos de Modelos Disponibles', 'Desde $27 BCV', 'G5 / G5 Plus', 27)" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-crimson-600 text-white text-xs font-semibold whitespace-nowrap transition-colors">
+          Pedir Modelos al WhatsApp
+        </button>
+      </div>
+
+      <!-- Product Grid -->
+      <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+        <!-- Rendered dynamically by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PORTAL CALCULADORA TASA BCV ==================== -->
+  <section id="portal-bcv" class="py-20 border-t border-white/5">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-3xl bg-gradient-to-br from-obsidian-900 via-obsidian-900 to-obsidian-800 border border-white/10 p-6 sm:p-10 shadow-2xl">
+        <!-- Header + Live API Status -->
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-7 mb-7 border-b border-white/10">
+          <div>
+            <div class="flex items-center gap-2 mb-1">
+              <span class="text-xs font-semibold uppercase tracking-widest text-crimson-400">Portal Financiero Garflow</span>
+              <span id="bcv-status-badge" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-zinc-800 text-zinc-300 border border-white/10">
+                <span class="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse"></span>
+                Consultando BCV...
+              </span>
+            </div>
+            <h2 class="font-display text-2xl sm:text-3xl font-bold text-white">Calculadora Oficial Tasa BCV</h2>
+            <p class="text-sm text-zinc-400 mt-1">Sincroniza automáticamente el dólar oficial BCV o ajústalo manualmente al valor exacto del día.</p>
+          </div>
+
+          <button id="refresh-bcv-btn" onclick="fetchLiveBcvRate()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-obsidian-950 hover:bg-crimson-600 text-white border border-white/15 hover:border-crimson-500 text-xs font-semibold transition-all self-start md:self-auto">
+            <i id="refresh-icon" class="fa-solid fa-rotate"></i>
+            <span>Actualizar Tasa BCV</span>
+          </button>
+        </div>
+
+        <!-- Quick Tariff Presets -->
+        <div class="mb-6">
+          <span class="block text-xs font-medium text-zinc-400 mb-2.5">Accesos rápidos de tarifas Garflow:</span>
+          <div class="flex flex-wrap gap-2">
+            <button onclick="setUsdAmount(27)" class="px-3.5 py-2 rounded-xl bg-obsidian-950 hover:bg-crimson-600/20 border border-white/10 hover:border-crimson-500/50 text-xs font-semibold text-white transition-all">
+              $27 — Zapato Base / Camisa G5
+            </button>
+            <button onclick="setUsdAmount(28)" class="px-3.5 py-2 rounded-xl bg-obsidian-950 hover:bg-crimson-600/20 border border-white/10 hover:border-crimson-500/50 text-xs font-semibold text-crimson-400 transition-all">
+              $28 — Camisa Fútbol G5 Plus
+            </button>
+            <button onclick="setUsdAmount(30)" class="px-3.5 py-2 rounded-xl bg-obsidian-950 hover:bg-crimson-600/20 border border-white/10 hover:border-crimson-500/50 text-xs font-semibold text-white transition-all">
+              $30 — Zapato G5 Intermedio
+            </button>
+            <button onclick="setUsdAmount(33)" class="px-3.5 py-2 rounded-xl bg-obsidian-950 hover:bg-crimson-600/20 border border-white/10 hover:border-crimson-500/50 text-xs font-semibold text-white transition-all">
+              $33 — Zapato G5 Tope Máximo
+            </button>
+          </div>
+        </div>
+
+        <!-- Calculator Inputs & Live Output -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 items-stretch">
+          <div class="p-4 rounded-2xl bg-obsidian-950 border border-white/10 flex flex-col justify-between">
+            <label for="calc-usd-input" class="block text-xs font-medium text-zinc-400 mb-2">Monto en Dólares ($ USD)</label>
+            <div class="relative flex items-center">
+              <span class="text-zinc-400 font-bold mr-2">$</span>
+              <input id="calc-usd-input" type="number" step="0.01" min="1" value="27" oninput="calculateBcvTotal()" class="w-full bg-transparent text-white font-display text-2xl font-bold focus:outline-none" />
+            </div>
+            <span class="text-[11px] text-zinc-500 mt-2">Puedes escribir cualquier monto</span>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-obsidian-950 border border-white/10 flex flex-col justify-between">
+            <label for="calc-bcv-rate" class="block text-xs font-medium text-zinc-400 mb-2">Tasa Oficial BCV (Bs. / $)</label>
+            <div class="relative flex items-center">
+              <span class="text-zinc-400 font-bold mr-2">Bs.</span>
+              <input id="calc-bcv-rate" type="number" step="0.01" min="1" value="48.50" oninput="onManualRateEdit()" class="w-full bg-transparent text-white font-display text-2xl font-bold focus:outline-none" />
+            </div>
+            <span id="bcv-last-updated" class="text-[11px] text-zinc-500 mt-2">Editable manualmente si lo deseas</span>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-gradient-to-br from-crimson-600/20 to-obsidian-950 border border-crimson-500/40 flex flex-col justify-between">
+            <span class="text-xs uppercase tracking-wider font-semibold text-crimson-400">Total a Pagar (Tasa BCV)</span>
+            <span id="calc-bs-output" class="font-display text-2xl sm:text-3xl font-bold text-white my-1">Bs. 1.309,50</span>
+            <button onclick="sendCalcToWhatsapp()" class="mt-2 inline-flex items-center justify-center gap-1.5 text-xs font-semibold text-white bg-crimson-600 hover:bg-crimson-500 py-2 px-3 rounded-xl transition-all">
+              <i class="fa-brands fa-whatsapp"></i>
+              <span>Consultar este monto</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-obsidian-950 border-t border-white/10 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-3.5">
+        <svg width="28" height="28" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18 3L31 8.5V18.5C31 26.2 25.4 31.8 18 34C10.6 31.8 5 26.2 5 18.5V8.5L18 3Z" stroke="#27272A" stroke-width="2" fill="#0E0E10"/>
+          <path d="M24.5 13.5C23.1 11.6 20.8 10.5 18 10.5C13.3 10.5 9.8 14 9.8 18.5C9.8 23 13.3 26.5 18 26.5C22.2 26.5 25.4 23.8 26 19.8H18V16.6H29.4V18.8C29.4 25.2 24.5 29.8 18 29.8C11.4 29.8 6.4 24.9 6.4 18.5C6.4 12.1 11.4 7.2 18 7.2C21.9 7.2 25.3 8.9 27.3 11.6L24.5 13.5Z" fill="#FFFFFF"/>
+          <path d="M17.5 16.6H29.4V19.8H19.2L17.5 16.6Z" fill="#EF4444"/>
+        </svg>
+        <div>
+          <span class="font-display font-bold text-white tracking-wider">GARFLOW</span>
+          <span class="text-xs text-zinc-400 block">@garflow.0410 • Calidad G5 & G5 Plus • Envíos Nacionales</span>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-center gap-4 text-xs text-zinc-400">
+        <span>WhatsApp Oficial: <strong class="text-white">+58 412-1571030</strong></span>
+        <span class="hidden sm:inline">•</span>
+        <span>Bajo pedido • Únicamente Tasa BCV</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODAL DE PEDIDO DIRECTO A WHATSAPP ==================== -->
+  <div id="order-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+    <div class="w-full max-w-md rounded-3xl bg-obsidian-900 border border-white/15 p-6 sm:p-7 shadow-2xl relative">
+      <button onclick="closeOrderModal()" aria-label="Cerrar ventana" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-obsidian-800 text-zinc-400 hover:text-white flex items-center justify-center transition-colors">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="flex items-center gap-2 text-crimson-400 text-xs font-semibold uppercase tracking-wider mb-2">
+        <i class="fa-solid fa-shield-halved"></i>
+        <span>Atención Directa Garflow.0410</span>
+      </div>
+      <h3 class="font-display text-2xl font-bold text-white mb-1">Armar Pedido por WhatsApp</h3>
+      <p class="text-xs text-zinc-400 mb-5">Completa los datos para abrir el chat directo con nuestro equipo (+58 412-1571030).</p>
+
+      <div class="space-y-4">
+        <div class="p-3.5 rounded-xl bg-obsidian-950 border border-white/10">
+          <span class="text-[11px] text-zinc-400 block">Artículo seleccionado</span>
+          <span id="modal-product-name" class="text-sm font-semibold text-white">Zapatos Nike / Jordan G5</span>
+          <div class="flex items-center justify-between mt-1">
+            <span id="modal-product-price" class="text-xs text-crimson-400 font-bold">$27 – $33 BCV</span>
+            <span id="modal-bs-estimate" class="text-xs text-zinc-300 font-medium">Ref: Bs. 1.309,50</span>
+          </div>
+        </div>
+
+        <!-- Quality Selector for Jerseys / Items -->
+        <div id="modal-quality-wrapper">
+          <label for="modal-quality" class="block text-xs font-medium text-zinc-300 mb-1.5">Calidad / Acabado</label>
+          <select id="modal-quality" onchange="updateModalBsEstimate()" class="w-full px-4 py-2.5 rounded-xl bg-obsidian-950 border border-white/15 text-white text-sm focus:outline-none focus:border-crimson-500">
+            <option value="Calidad G5 ($27 BCV)" data-usd="27">Calidad G5 ($27 BCV)</option>
+            <option value="Calidad G5 Plus — Parches Gamuzados ($28 BCV)" data-usd="28">Calidad G5 Plus — Parches Gamuzados ($28 BCV)</option>
+            <option value="Calidad G5 Calzado ($27 - $33 BCV)" data-usd="27">Calidad G5 Calzado ($27 – $33 BCV)</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="modal-size" class="block text-xs font-medium text-zinc-300 mb-1.5">Talla deseada (EUR / US o S-XL)</label>
+          <input id="modal-size" type="text" placeholder="Ej. 41 EUR / Talla M" class="w-full px-4 py-2.5 rounded-xl bg-obsidian-950 border border-white/15 text-white text-sm focus:outline-none focus:border-crimson-500" />
+        </div>
+
+        <div>
+          <label for="modal-city" class="block text-xs font-medium text-zinc-300 mb-1.5">Ciudad / Agencia de Envío Nacional</label>
+          <input id="modal-city" type="text" placeholder="Ej. Caracas, Valencia, Barquisimeto (Zoom / MRW)" class="w-full px-4 py-2.5 rounded-xl bg-obsidian-950 border border-white/15 text-white text-sm focus:outline-none focus:border-crimson-500" />
+        </div>
+
+        <div class="pt-2">
+          <button onclick="launchWhatsAppOrder()" class="w-full py-3.5 rounded-xl bg-crimson-600 hover:bg-crimson-500 text-white font-semibold text-sm flex items-center justify-center gap-2 transition-all shadow-lg shadow-crimson-600/25">
+            <i class="fa-brands fa-whatsapp text-base"></i>
+            <span>Enviar Pedido a +58 412-1571030</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+  <script>
+    const WHATSAPP_NUMBER = '584121571030';
+
+    // Catálogo base listo para incorporar los modelos reales que nos envíes
+    const products = [
+      {
+        id: 1,
+        category: 'zapatos',
+        brand: 'NIKE & JORDAN',
+        title: 'Zapatos Urbanos & Basket G5',
+        price: '$27 – $33 BCV',
+        baseUsd: 27,
+        defaultQuality: 'Calidad G5 Calzado ($27 - $33 BCV)',
+        badge: 'Desde $27 hasta $33 BCV',
+        description: 'Siluetas Nike y Air Jordan calidad G5. El precio varía entre $27 y máximo $33 BCV según el modelo.',
+        image: 'https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=800&q=80',
+        fallback: 'https://placehold.co/600x400/16161A/EF4444?text=NIKE+%26+JORDAN+G5'
+      },
+      {
+        id: 2,
+        category: 'zapatos',
+        brand: 'ADIDAS & ASICS',
+        title: 'Zapatos Running & Confort G5',
+        price: '$27 – $33 BCV',
+        baseUsd: 27,
+        defaultQuality: 'Calidad G5 Calzado ($27 - $33 BCV)',
+        badge: 'Desde $27 hasta $33 BCV',
+        description: 'Modelos Adidas y Asics calidad G5 verificada. Rango de precios desde $27 hasta $33 BCV.',
+        image: 'https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=800&q=80',
+        fallback: 'https://placehold.co/600x400/16161A/EF4444?text=ADIDAS+%26+ASICS+G5'
+      },
+      {
+        id: 3,
+        category: 'futbol',
+        brand: 'FC BARCELONA & REAL MADRID',
+        title: 'Camisetas Fútbol G5 & G5 Plus',
+        price: '$27 G5 • $28 G5+',
+        baseUsd: 28,
+        defaultQuality: 'Calidad G5 Plus — Parches Gamuzados ($28 BCV)',
+        badge: '$27 G5 | $28 G5 Plus',
+        description: 'Versión G5 en $27 BCV y versión G5 Plus en $28 BCV con parches superiores y detalles gamuzados.',
+        image: 'https://images.unsplash.com/photo-1577212017184-80cc0da11082?auto=format&fit=crop&w=800&q=80',
+        fallback: 'https://placehold.co/600x400/16161A/EF4444?text=CAMISETAS+FUTBOL+G5%2B'
+      },
+      {
+        id: 4,
+        category: 'futbol',
+        brand: 'CLUBES Y SELECCIONES',
+        title: 'Camisas Deportivas G5 / G5 Plus',
+        price: '$27 G5 • $28 G5+',
+        baseUsd: 27,
+        defaultQuality: 'Calidad G5 ($27 BCV)',
+        badge: 'G5 & G5 Plus',
+        description: 'Repertorio deportivo disponible bajo pedido con acabados de primera calidad y escudos de alta definición.',
+        image: 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80',
+        fallback: 'https://placehold.co/600x400/16161A/EF4444?text=CAMISAS+DEPORTIVAS'
+      },
+      {
+        id: 5,
+        category: 'zapatos',
+        brand: 'PRÓXIMOS MODELOS',
+        title: 'Espacio Listo para tu Catálogo',
+        price: '$27 – $33 BCV',
+        baseUsd: 27,
+        defaultQuality: 'Calidad G5 Calzado ($27 - $33 BCV)',
+        badge: 'Bajo Pedido',
+        description: 'Envíanos las fotos de los modelos disponibles para publicar cada referencia exacta con su precio BCV.',
+        image: 'https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=800&q=80',
+        fallback: 'https://placehold.co/600x400/16161A/EF4444?text=GARFLOW+MODELOS'
+      },
+      {
+        id: 6,
+        category: 'casual',
+        brand: 'LÍNEA COMPLEMENTARIA',
+        title: 'Ropa Casual (Stock Limitado)',
+        price: 'Consultar BCV',
+        baseUsd: 27,
+        defaultQuality: 'Calidad G5 ($27 BCV)',
+        badge: 'Poca Disponibilidad',
+        description: 'Prendas casuales seleccionadas bajo disponibilidad puntual. Consulta existencia directa al WhatsApp.',
+        image: 'https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=800&q=80',
+        fallback: 'https://placehold.co/600x400/16161A/EF4444?text=ROPA+CASUAL+GARFLOW'
+      }
+    ];
+
+    // Renderizar catálogo
+    function renderCatalog(filter = 'all') {
+      const grid = document.getElementById('catalog-grid');
+      const filtered = filter === 'all' ? products : products.filter(p => p.category === filter);
+
+      grid.innerHTML = filtered.map(item => `
+        <article class="rounded-2xl bg-obsidian-900 border border-white/10 overflow-hidden flex flex-col justify-between hover:border-crimson-500/60 transition-all duration-300 group">
+          <div>
+            <div class="relative aspect-[16/11] bg-obsidian-950 overflow-hidden">
+              <img
+                src="${item.image}"
+                alt="${item.title}"
+                onerror="this.src='${item.fallback}'"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-obsidian-950/90 backdrop-blur-md border border-crimson-500/40 text-xs font-bold text-crimson-400">
+                ${item.badge}
+              </span>
+            </div>
+            <div class="p-6">
+              <p class="text-[11px] font-semibold uppercase tracking-widest text-crimson-400 mb-1">${item.brand}</p>
+              <h3 class="font-display text-xl font-bold text-white mb-2">${item.title}</h3>
+              <p class="text-sm text-zinc-400 leading-relaxed">${item.description}</p>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6 pt-3 flex items-center justify-between border-t border-white/5 mt-auto">
+            <div>
+              <span class="text-[11px] text-zinc-400 block">Tarifa Oficial BCV</span>
+              <span class="font-display text-lg font-bold text-white">${item.price}</span>
+            </div>
+            <button
+              onclick="openOrderModal('${item.brand} — ${item.title}', '${item.price}', '${item.defaultQuality}', ${item.baseUsd})"
+              class="px-4 py-2.5 rounded-xl bg-crimson-600 hover:bg-crimson-500 text-white text-xs font-semibold transition-all shadow-md shadow-crimson-600/20"
+            >
+              Pedir por WhatsApp
+            </button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    // Filtrar categorías
+    function filterCatalog(category) {
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        if (btn.dataset.filter === category) {
+          btn.classList.remove('bg-obsidian-800', 'text-zinc-300', 'border', 'border-white/10');
+          btn.classList.add('bg-crimson-600', 'text-white', 'font-semibold');
+        } else {
+          btn.classList.add('bg-obsidian-800', 'text-zinc-300', 'border', 'border-white/10');
+          btn.classList.remove('bg-crimson-600', 'text-white');
+        }
+      });
+      renderCatalog(category);
+    }
+
+    // ==================== PORTAL TASA BCV EN VIVO + MANUAL ====================
+    function formatBs(amount) {
+      return 'Bs. ' + amount.toLocaleString('es-VE', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    }
+
+    function calculateBcvTotal() {
+      const usd = parseFloat(document.getElementById('calc-usd-input').value) || 0;
+      const rate = parseFloat(document.getElementById('calc-bcv-rate').value) || 0;
+      const totalBs = usd * rate;
+      document.getElementById('calc-bs-output').textContent = formatBs(totalBs);
+      updateModalBsEstimate();
+    }
+
+    function setUsdAmount(amount) {
+      document.getElementById('calc-usd-input').value = amount;
+      calculateBcvTotal();
+    }
+
+    function onManualRateEdit() {
+      const badge = document.getElementById('bcv-status-badge');
+      badge.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-crimson-500"></span> Tasa Ajustada Manualmente';
+      document.getElementById('bcv-last-updated').textContent = 'Valor ingresado manualmente por el usuario';
+      calculateBcvTotal();
+    }
+
+    async function fetchLiveBcvRate() {
+      const badge = document.getElementById('bcv-status-badge');
+      const updatedText = document.getElementById('bcv-last-updated');
+      const icon = document.getElementById('refresh-icon');
+      icon.classList.add('fa-spin');
+
+      badge.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse"></span> Sincronizando BCV...';
+
+      // Intentamos consultar APIs públicas de tasa oficial BCV en Venezuela
+      const endpoints = [
+        'https://ve.dolarapi.com/v1/dolares/oficial',
+        'https://pydolarve.org/api/v1/dollar?page=bcv'
+      ];
+
+      let fetchedRate = null;
+
+      for (const url of endpoints) {
+        try {
+          const response = await fetch(url, { cache: 'no-store' });
+          if (!response.ok) continue;
+          const data = await response.json();
+
+          if (data && typeof data.promedio === 'number') {
+            fetchedRate = data.promedio;
+            break;
+          } else if (data && data.monitors && data.monitors.usd && typeof data.monitors.usd.price === 'number') {
+            fetchedRate = data.monitors.usd.price;
+            break;
+          }
+        } catch (err) {
+          // Si falla un endpoint, probamos el siguiente o pasamos al modo manual
+        }
+      }
+
+      icon.classList.remove('fa-spin');
+
+      if (fetchedRate && fetchedRate > 0) {
+        document.getElementById('calc-bcv-rate').value = fetchedRate.toFixed(2);
+        badge.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Tasa BCV Sincronizada';
+        const now = new Date();
+        updatedText.textContent = `Actualizado hoy a las ${now.toLocaleTimeString('es-VE', { hour: '2-digit', minute: '2-digit' })}`;
+      } else {
+        badge.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span> Modo Manual Activo';
+        updatedText.textContent = 'Ingresa la tasa BCV del día en la casilla superior';
+      }
+
+      calculateBcvTotal();
+    }
+
+    function sendCalcToWhatsapp() {
+      const usd = parseFloat(document.getElementById('calc-usd-input').value) || 27;
+      const rate = parseFloat(document.getElementById('calc-bcv-rate').value) || 0;
+      const totalBs = formatBs(usd * rate);
+      const message = `Hola Garflow (@garflow.0410), vengo desde su página web.\nQuiero consultar un artículo de *$${usd} BCV* (aprox. *${totalBs}* a tasa ${rate.toFixed(2)} Bs/$).`;
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
+    }
+
+    // ==================== MODAL & WHATSAPP DIRECTO (+58 412-1571030) ====================
+    let selectedProductTitle = '';
+    let selectedProductPriceLabel = '';
+    let selectedBaseUsd = 27;
+
+    function openOrderModal(productTitle, priceLabel, defaultQuality, baseUsd) {
+      selectedProductTitle = productTitle;
+      selectedProductPriceLabel = priceLabel;
+      selectedBaseUsd = baseUsd || 27;
+
+      document.getElementById('modal-product-name').textContent = productTitle;
+      document.getElementById('modal-product-price').textContent = priceLabel;
+
+      const qualitySelect = document.getElementById('modal-quality');
+      for (let i = 0; i < qualitySelect.options.length; i++) {
+        if (qualitySelect.options[i].value === defaultQuality) {
+          qualitySelect.selectedIndex = i;
+          break;
+        }
+      }
+
+      updateModalBsEstimate();
+      const modal = document.getElementById('order-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeOrderModal() {
+      const modal = document.getElementById('order-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function updateModalBsEstimate() {
+      const qualitySelect = document.getElementById('modal-quality');
+      const selectedOption = qualitySelect.options[qualitySelect.selectedIndex];
+      const usd = parseFloat(selectedOption.getAttribute('data-usd')) || selectedBaseUsd;
+      const rate = parseFloat(document.getElementById('calc-bcv-rate').value) || 0;
+      document.getElementById('modal-bs-estimate').textContent = `Ref. BCV: ${formatBs(usd * rate)}`;
+    }
+
+    function launchWhatsAppOrder() {
+      const quality = document.getElementById('modal-quality').value;
+      const size = document.getElementById('modal-size').value.trim() || 'Por confirmar';
+      const city = document.getElementById('modal-city').value.trim() || 'Envío nacional por definir';
+      const rate = parseFloat(document.getElementById('calc-bcv-rate').value) || 0;
+      const bsRef = document.getElementById('modal-bs-estimate').textContent;
+
+      const text = `Hola *Garflow* (@garflow.0410), quiero realizar una consulta bajo pedido:\n\n` +
+        `• *Producto:* ${selectedProductTitle}\n` +
+        `• *Calidad:* ${quality}\n` +
+        `• *Talla:* ${size}\n` +
+        `• *Destino Nacional:* ${city}\n` +
+        `• *Estimado (${rate.toFixed(2)} Bs/$):* ${bsRef}\n\n` +
+        `Quedo atento para confirmar disponibilidad.`;
+
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+      window.open(url, '_blank', 'noopener,noreferrer');
+    }
+
+    // Inicialización al cargar
+    window.addEventListener('DOMContentLoaded', () => {
+      renderCatalog('all');
+      calculateBcvTotal();
+      fetchLiveBcvRate();
+    });
+  </script>
+</body>
+</html>
